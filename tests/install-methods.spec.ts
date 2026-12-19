@@ -8,6 +8,10 @@ test('homepage install methods copy the selected command and show success or ret
   await expect(copy).toContainText('npm install -g osmogrep');
   await copy.click(); await expect(copy).toContainText('Copied');
   expect(await page.evaluate(() => (window as Window & { installedCommand?: string }).installedCommand)).toBe('npm install -g osmogrep');
+  await install.getByRole('button', { name: 'npx', exact: true }).click();
+  await expect(copy).toContainText('npx addfmb osmogrep');
+  await copy.click();
+  expect(await page.evaluate(() => (window as Window & { installedCommand?: string }).installedCommand)).toBe('npx addfmb osmogrep');
   const pnpm = install.getByRole('button', { name: 'pnpm', exact: true });
   await pnpm.focus(); await pnpm.press('Enter');
   await expect(pnpm).toHaveAttribute('aria-pressed', 'true');
@@ -31,7 +35,7 @@ test('installer fits a phone and respects reduced motion', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 844 }); await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   const install = page.locator('.copy-install');
-  for (const name of ['npm', 'pnpm', 'brew', 'curl', 'cargo', 'source']) {
+  for (const name of ['npm', 'npx', 'pnpm', 'brew', 'curl', 'cargo', 'source']) {
     await install.getByRole('button', { name, exact: true }).click();
     expect(await install.evaluate(element => element.scrollWidth <= element.clientWidth)).toBe(true);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

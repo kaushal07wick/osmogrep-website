@@ -7,6 +7,7 @@ import styles from './CopyInstall.module.css';
 
 const METHODS = [
   { id: 'npm', icon: SiNpm, cmd: 'npm install -g osmogrep', note: 'Node.js 22.19+' },
+  { id: 'npx', icon: null, cmd: 'npx addfmb osmogrep', note: 'Installs in your project' },
   { id: 'pnpm', icon: SiPnpm, cmd: 'pnpm add -g osmogrep', note: 'Node.js 22.19+' },
   { id: 'brew', icon: SiHomebrew, cmd: 'brew install kaushal07wick/tap/osmogrep', note: 'Mac arm64 · Linux x64' },
   { id: 'curl', icon: null, cmd: 'curl -fsSL https://osmogrep.com/install.sh | sh', note: 'macOS · Linux' },

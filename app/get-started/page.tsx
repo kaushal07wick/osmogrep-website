@@ -9,7 +9,7 @@ export default function GetStarted() {
           <div className="page-chip">Get Started</div>
           <h1 className="text-4xl md:text-5xl font-bold text-ink mb-4">Install Osmogrep</h1>
           <p className="text-lg text-ink-light max-w-2xl">
-            Install with npm or pnpm, then run <code>osmogrep</code> inside your project. The launcher downloads the native Rust binary on first launch. Node.js 22.19+ is required.
+            Install globally with npm or pnpm, then run <code>osmogrep</code> inside your project. The launcher downloads the native Rust binary on first launch. Node.js 22.19+ is required.
           </p>
         </div>
       </section>
@@ -17,9 +17,13 @@ export default function GetStarted() {
       <section className="container mx-auto px-6 mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
         <div className="lg:col-span-8 space-y-6">
           <div className="install-step">
-            <h2 className="text-2xl font-bold text-ink mb-3">Install with npm or pnpm</h2>
+            <h2 className="text-2xl font-bold text-ink mb-3">Install globally with npm or pnpm</h2>
             <CopyCommandBlock code="npm install -g osmogrep" />
             <CopyCommandBlock code="pnpm add -g osmogrep" />
+          </div>
+          <div className="install-step">
+            <h2 className="text-2xl font-bold text-ink mb-3">Or install and run in this project</h2>
+            <CopyCommandBlock code="npx addfmb osmogrep" />
           </div>
           <div className="install-step">
             <h2 className="text-2xl font-bold text-ink mb-3">Other installation methods</h2>
