@@ -1,5 +1,19 @@
 [
   {
+    "id": "terminal-0-4-11",
+    "product": "Terminal",
+    "version": "v0.4.11",
+    "date": "2026-12-21",
+    "title": "Transparent animations in the terminal",
+    "summary": "Your terminal background now shows through the opening animation and the working orb. The solid square around the artwork is gone on compatible terminals, including Antimatter.",
+    "changes": [
+      "The dots keep their original colors and timing in both light and dark themes.",
+      "This release includes the faster startup and draft editing from v0.4.10."
+    ],
+    "commits": ["d39424181ef9a371d3e836160f49f13bb7b94253"],
+    "link": { "label": "Download v0.4.11", "href": "https://github.com/kaushal07wick/OsmoGrep/releases/tag/v0.4.11" }
+  },
+  {
     "id": "terminal-0-4-10",
     "product": "Terminal",
     "version": "v0.4.10",
