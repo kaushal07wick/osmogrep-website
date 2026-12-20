@@ -41,3 +41,16 @@ test('installer fits a phone and respects reduced motion', async ({ page }) => {
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }
 });
+
+test('the installation guide links to the terminal release in the public feed', async ({ page, request }) => {
+  const updates = await (await request.get('/changelog.json')).json();
+  const release = updates.find((entry: { product: string }) => entry.product === 'Terminal');
+  await page.goto('/get-started');
+  await expect(page.getByText('brew install kaushal07wick/tap/osmogrep', { exact: true })).toBeVisible();
+  const link = page.getByRole('link', { name: `What’s new in ${release.version}` });
+  await expect(link).toHaveAttribute('href', `/changelog#${release.id}`);
+  await link.click();
+  const note = page.locator(`article#${release.id}`);
+  await expect(note).toContainText(release.title);
+  await expect(note.getByRole('link', { name: release.link.label })).toHaveAttribute('href', release.link.href);
+});

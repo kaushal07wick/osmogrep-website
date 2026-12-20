@@ -1,5 +1,21 @@
 [
   {
+    "id": "terminal-0-4-10",
+    "product": "Terminal",
+    "version": "v0.4.10",
+    "date": "2026-12-21",
+    "title": "A lighter start for the CLI",
+    "summary": "In Ghostty and Kitty, OsmoGrep can open the welcome screen and edit your first draft in Rust. The Node.js renderer starts when chat, settings or richer content needs it.",
+    "changes": [
+      "The intro animation and working orb keep the same artwork.",
+      "On macOS and Linux, the npm launcher hands off to the native binary without leaving an extra process running.",
+      "Large source files load in pages, with a way to continue reading long lines.",
+      "Neovim selections now reach the chat composer more reliably."
+    ],
+    "commits": ["cb3e73b65d23b17bc568e890505c13b27eee11f5"],
+    "link": { "label": "Download v0.4.10", "href": "https://github.com/kaushal07wick/OsmoGrep/releases/tag/v0.4.10" }
+  },
+  {
     "id": "terminal-0-4-3",
     "product": "Terminal",
     "version": "v0.4.3",
