@@ -1,5 +1,34 @@
 [
   {
+    "id": "terminal-0-4-13",
+    "product": "Terminal",
+    "version": "v0.4.13",
+    "date": "2026-12-21",
+    "title": "Lighter typing and scrolling in long chats",
+    "summary": "OsmoGrep now handles ordinary typing in Rust even when the previous reply contains formatted code or a diff. Scrolling reuses the layout of earlier messages.",
+    "changes": [
+      "Plain terminals can show the welcome screen, drafts and simple conversations without starting Node.js.",
+      "On supported static screens, the extra renderer closes after five idle seconds and starts again when needed.",
+      "With the input empty, press End to jump to the latest activity."
+    ],
+    "commits": ["12c55cf899e2847352351dcbe5df350630e75c84"],
+    "link": { "label": "Download v0.4.13", "href": "https://github.com/kaushal07wick/OsmoGrep/releases/tag/v0.4.13" }
+  },
+  {
+    "id": "terminal-0-4-12",
+    "product": "Terminal",
+    "version": "v0.4.12",
+    "date": "2026-12-21",
+    "title": "Preview files beside your chat",
+    "summary": "Click the top-right arrow or press Ctrl+B to open a tabbed file viewer alongside your conversation.",
+    "changes": [
+      "Preview HTML, images, PDFs, documents, slides and video with compatible local viewers.",
+      "Browse saved sessions and preview conversations without starting Node.js on supported terminals."
+    ],
+    "commits": ["61a9b2fbc0eee77003fc0d516abf17f3dfa4ae0e"],
+    "link": { "label": "Download v0.4.12", "href": "https://github.com/kaushal07wick/OsmoGrep/releases/tag/v0.4.12" }
+  },
+  {
     "id": "terminal-0-4-11",
     "product": "Terminal",
     "version": "v0.4.11",
